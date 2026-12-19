@@ -1,0 +1,137 @@
+# Catppuccin Frost Light: frost-tinged Catppuccin Latte.
+# Shell surfaces are translucent so Hyprland's glassy blur shows the
+# blurred wallpaper through the bar, popups, menus and notifications.
+# Alphas run higher than the dark theme's so dark text stays readable
+# over a light wallpaper.
+
+[bar]
+background       = "#eff1f5"
+background-alpha = 0.55
+text             = "#4c4f69"
+active           = "#d20f39"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "#1e66f5"
+active-border-foreground = "#1e66f5"
+
+[controls]
+normal-color        = "#4c4f69"
+normal-fill-alpha   = 0.05
+normal-border       = "#4c4f69"
+normal-border-width = 1
+normal-border-alpha = 0.35
+
+hover-cursor-color        = "#1e66f5"
+hover-cursor-fill-alpha   = 0.10
+hover-cursor-border       = "#1e66f5"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.45
+
+focus-color        = "#1e66f5"
+focus-fill-alpha   = 0.12
+focus-border       = "#1e66f5"
+focus-border-width = 1
+focus-border-alpha = 0.70
+
+selected-color        = "#1e66f5"
+selected-fill-alpha   = 0.18
+selected-border       = "#1e66f5"
+selected-border-width = 0
+selected-border-alpha = 1.0
+
+pressed-fill-alpha   = 0.22
+selection-fill-alpha = 0.32
+
+[spacing]
+scale           = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#eff1f5"
+background-alpha = 0.68
+text             = "#4c4f69"
+border           = "hyprland.active-border"
+border-alpha     = 0.80
+border-width     = 2
+
+[tooltip]
+background       = "#eff1f5"
+background-alpha = 0.82
+text             = "#4c4f69"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 0.70
+
+[notifications]
+background       = "#eff1f5"
+background-alpha = 0.70
+text             = "#4c4f69"
+border           = "hyprland.active-border"
+border-alpha     = 0.80
+border-width     = 1
+countdown        = "#1e66f5"
+
+[launcher]
+background                = "#eff1f5"
+background-alpha          = 0.62
+text                      = "#4c4f69"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 0.70
+scrim                     = "#4c4f69"
+scrim-alpha               = 0.15
+selected-background       = "#1e66f5"
+selected-background-alpha = 0.15
+selected-text             = "#1552c9"
+selected-border           = "hyprland.active-border-foreground"
+selected-border-alpha     = 0.45
+
+[menu]
+background                = "#eff1f5"
+background-alpha          = 0.70
+text                      = "#4c4f69"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 0.70
+scrim                     = "#4c4f69"
+scrim-alpha               = 0.15
+selected-background       = "#1e66f5"
+selected-background-alpha = 0.15
+selected-text             = "#1552c9"
+selected-border           = "hyprland.active-border-foreground"
+selected-border-alpha     = 0.45
+
+[polkit]
+background       = "#eff1f5"
+background-alpha = 0.86
+text             = "#4c4f69"
+text-error       = "#d20f39"
+border           = "hyprland.active-border"
+border-error     = "#d20f39"
+border-alpha     = 0.80
+scrim            = "#4c4f69"
+scrim-alpha      = 0.25
+accent           = "#1e66f5"
+
+[lock]
+background       = "#eff1f5"
+background-alpha = 0.94
+text             = "#4c4f69"
+placeholder      = "#9ca0b0"
+text-error       = "#d20f39"
+border           = "hyprland.active-border"
+border-active    = "hyprland.active-border"
+border-error     = "#d20f39"
+border-alpha     = 1.0
+selection        = "#1e66f5"
+selection-alpha  = 0.32
+
+[image-picker]
+text                    = "#4c4f69"
+selected-border         = "#1e66f5"
+selected-border-alpha   = 1.0
+unselected-border       = "#4c4f69"
+unselected-border-alpha = 0.28
